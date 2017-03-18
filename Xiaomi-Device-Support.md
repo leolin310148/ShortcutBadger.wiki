@@ -12,3 +12,4 @@ ShortcutBadger.applyNotification(getApplicationContext(), notification, badgeCou
 ```
 to let ShortcutBadger help to update the notification to let Xiaomi recognize the badgeCount.
 
+You can view the example [here](https://github.com/leolin310148/ShortcutBadger/blob/master/SampleApp/src/main/java/me/leolin/shortcutbadger/example/BadgeIntentService.java)
